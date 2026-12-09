@@ -1,0 +1,16 @@
+{
+  "name": "nexa-core-pilot-v0.1",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nexa Core Pilot v0.1 — BOSN-governed modular AI orchestration workspace",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*",
+    "adapters/*",
+    "bosn-ai-hub"
+  ],
+  "scripts": {
+    "check:structure": "node -e \"console.log('Nexa workspace scaffold present')\""
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "@nexa/bosn-ai-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter structure for the BOSN AI Orchestrator Hub reference"
+}
